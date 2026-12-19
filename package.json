@@ -1,6 +1,6 @@
 {
   "name": "onvista-stock-url-finder",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "private": true,
   "scripts": {
     "check": "node tools/check.cjs",
